@@ -238,8 +238,38 @@
 
 
 
+# Divide and Conquer
+
+1) Merge-Sort für das Sortieren
+1) Karatsuba-Multiplikation
+1) Diskrete Fouriertransformation
+1) Master- Theorem
+
+<details>
+<summary class="n"><u><b>Wie funktioniert d. Divide and Conquer Methode ?</b></u></summary>
+
+![alt text](image-1.png)
+
+* Werden dann zusammengebaut: rekusiv
+
+</details>
 
 
+<details>
+<summary class="n"><u><b>Wie funktioniert das Merge-Sort allgem. ?</b></u></summary>
+
+<details>
+<summary class="n"><u><b>Was wird geg.?</b></u></summary>
+
+* unsort. Liste
+</details>
+
+* wenn $A$ nur aus einem Elem. besteht $\underrightarrow{\ \ \ \ \textcolor{#83b7ea}{\text{return}}\ \ \ \ }$ A
+
+
+
+
+</details>
 
 
 
