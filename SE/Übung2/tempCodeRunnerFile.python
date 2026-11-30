@@ -1,0 +1,10 @@
+
+def findNum(a, z):
+    for idx, num in enumerate(a):
+        if num == z:
+            return f"D. Zahl {z} befindet sich an d. Pos. {idx}."
+    return f"D. Zahl {z} wurde in der Liste ({a}) nicht gefunden."
+        
+a = [0,2,1,45,6,7]
+z = int(input("Welche Zahl wird gesucht ?: "))
+print(findNum(a, z))
