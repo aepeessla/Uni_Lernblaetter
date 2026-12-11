@@ -268,6 +268,13 @@ $\sum_{k=1}^n k = \frac{n(n+1)}{2}$
 
 ![alt text](image-3.png)
 </details>
+
+<details>
+<summary class="n"><u><b>Ziehe $\sum_{k=1}^{n+1} k^2 = \sum_{k=1}^{n} k^2 + \text{?}$ richtig auseinander.</b></u></summary>
+
+</details>
+
+
 </details>
 
 
