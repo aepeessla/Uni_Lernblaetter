@@ -311,15 +311,21 @@ $$= \sum_{k=1}^{n} 3k + 6n+ 9$$
 
 ![alt text](image-4.png)
 
+<span style="color: rgb(255, 0, 0) ">Man beginnt mit der rechten Seite & muss d. rechte & d. Linke Seite so behandeln, als wären sie 2 unabhängige Gleichungen !</span>
+
+
 <details>
 <summary class="n"><u><b>Bew. $\forall n \ge 2 gilt: 3^n \gt 2n + 1$</b></u></summary>
 
 ![alt text](image-5.png)
 </details>
 
+## Induktion über Rekursionsgleichungen / Substitutionsmethode
 
+<details>
+<summary class="n"><u><b>Gegeben sei die Rekursionsgleichung (für Zweierpotenzen $n = 2^k$ mit $n \ge 1$):$$T(n) = 2 \cdot T\left(\frac{n}{2}\right) + n \quad \text{mit } T(1) = 1$$Beweise mit vollständiger Induktion (über $n = 2^k$, also Induktionsschritt $\frac{n}{2} \to n$), dass für alle Zweierpotenzen $n \ge 1$ gilt:$$T(n) = n \cdot \log_2(n) + n$$</b></u></summary>
 
-
+</details>
 
 
 

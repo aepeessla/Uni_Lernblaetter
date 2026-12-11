@@ -692,9 +692,14 @@ code {
 <p><img src="Scan_20261211.jpg" alt="alt text"></p>
 <h2 id="d-ungleichung">D. Ungleichung <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mn>2</mn><mi>n</mi></msup><mo>&gt;</mo><mi>n</mi></mrow><annotation encoding="application/x-tex">2^n &gt; n</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.7035em;vertical-align:-0.0391em;"></span><span class="mord"><span class="mord">2</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.6644em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">n</span></span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">&gt;</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.4306em;"></span><span class="mord mathnormal">n</span></span></span></span></h2>
 <p><img src="image-4.png" alt="alt text"></p>
+<p><span style="color: rgb(255, 0, 0) ">Man beginnt mit der rechten Seite &amp; muss d. rechte &amp; d. Linke Seite so behandeln, als wären sie 2 unabhängige Gleichungen !</span></p>
 <details>
 <summary class="n"><u><b>Bew. $\forall n \ge 2 gilt: 3^n \gt 2n + 1$</b></u></summary>
 <p><img src="image-5.png" alt="alt text"></p>
+</details>
+<h2 id="induktion-über-rekursionsgleichungen--substitutionsmethode">Induktion über Rekursionsgleichungen / Substitutionsmethode</h2>
+<details>
+<summary class="n"><u><b>Gegeben sei die Rekursionsgleichung (für Zweierpotenzen $n = 2^k$ mit $n \ge 1$):$$T(n) = 2 \cdot T\left(\frac{n}{2}\right) + n \quad \text{mit } T(1) = 1$$Beweise mit vollständiger Induktion (über $n = 2^k$, also Induktionsschritt $\frac{n}{2} \to n$), dass für alle Zweierpotenzen $n \ge 1$ gilt:$$T(n) = n \cdot \log_2(n) + n$$</b></u></summary>
 </details>
 <script>
   window.MathJax = {
