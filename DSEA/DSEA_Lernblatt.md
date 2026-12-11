@@ -272,7 +272,34 @@ $\sum_{k=1}^n k = \frac{n(n+1)}{2}$
 <details>
 <summary class="n"><u><b>Ziehe $\sum_{k=1}^{n+1} k^2 = \sum_{k=1}^{n} k^2 + \text{?}$ richtig auseinander.</b></u></summary>
 
+$$\sum_{k=1}^{n+1} k^2 = \sum_{k=1}^{n} k^2 + ((n+1)^2)$$
+$$\sum_{k=1}^{n+1} k^2 = \sum_{k=1}^{n} k^2 + (n^2 + 2n + 1)$$
 </details>
+
+<details>
+<summary class="n"><u><b>Ziehe $\sum_{k=1}^{n+1} (2k - 1) = \sum_{k=1}^{n} (2k - 1) + \text{?}$ richtig auseinander.</b></u></summary>
+
+$$\sum_{k=1}^{n+1} (2k - 1) = \sum_{k=1}^{n} (2k - 1) + (2 \cdot (n+1) -1)$$
+$$= \sum_{k=1}^{n} (2k - 1) + ((2n+2) -1)$$
+$$= \sum_{k=1}^{n} (2k - 1) + (2n+1)$$
+</details>
+
+<details>
+<summary class="n"><u><b>Ziehe $\sum_{k=1}^{n+1} \frac{1}{k(k+1)} = \sum_{k=1}^{n} \frac{1}{k(k+1)} + \text{?}$ richtig auseinander.</b></u></summary>
+
+$$\sum_{k=1}^{n+1} \frac{1}{k(k+1)} = \sum_{k=1}^{n} \frac{1}{k(k+1)} + \left(\frac{1}{(n+1)((n+1)+1)} \right)$$
+$$= \sum_{k=1}^{n} \frac{1}{k(k+1)} + \left(\frac{1}{(n+1)(n+2)} \right)$$
+$$= \sum_{k=1}^{n} \frac{1}{k(k+1)} + \left(\frac{1}{n^2 + 3n + 2} \right)$$
+</details>
+
+<details>
+<summary class="n"><u><b>Ziehe $\sum_{k=1}^{n+2} 3k = \sum_{k=1}^{n} 3k + \text{?} + \text{?}$ 2 $\times$ richtig auseinander.</b></u></summary>
+
+
+$$= \sum_{k=1}^{n} 3k +  3(n+1) + 3(n+2)$$
+$$= \sum_{k=1}^{n} 3k + 6n+ 9$$
+</details>
+
 
 
 </details>
