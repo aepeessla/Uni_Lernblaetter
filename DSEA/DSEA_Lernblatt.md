@@ -299,17 +299,15 @@ $$= \sum_{k=1}^{n} \frac{1}{k(k+1)} + \left(\frac{1}{n^2 + 3n + 2} \right)$$
 $$= \sum_{k=1}^{n} 3k +  3(n+1) + 3(n+2)$$
 $$= \sum_{k=1}^{n} 3k + 6n+ 9$$
 </details>
-
-
-
 </details>
 
 
+## Teilbarkeit v. $n^5 durch 5$
+
+![alt text](Scan_20261211.jpg)
 
 
-
-
-
+## D. Ungleichung $2^n > n$
 
 
 
