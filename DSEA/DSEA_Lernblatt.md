@@ -246,6 +246,34 @@ $\mathcal{O}(1)$
 </details>
 </details>
 
+# Vollständige Induktion
+
+<details>
+<summary class="n"><u><b>Wie lautet d. Algm. Aufbau einer vollständigen Induktion ?</b></u></summary>
+
+1) Induktionsanfang (IA)
+2) Induktionsvorraussitzung (IV)
+3) Induktionsschritt (IS)
+</details>
+
+## D. Gaußsche Summernformel
+
+<details>
+<summary class="n"><u><b>Wie lautet d. Gaußsche Summenformel ?</b></u></summary>
+
+$\sum_{k=1}^n k = \frac{n(n+1)}{2}$
+
+<details>
+<summary class="n"><u><b>Beweise d. Gültigkeit durch d. vollständige Induktion.</b></u></summary>
+
+![alt text](image-3.png)
+</details>
+</details>
+
+
+
+
+
 
 
 
