@@ -302,14 +302,20 @@ $$= \sum_{k=1}^{n} 3k + 6n+ 9$$
 </details>
 
 
-## Teilbarkeit v. $n^5 durch 5$
+## Teilbarkeit v. $n^5 - 5 \bmod 5 = 0 ?$
 
 ![alt text](Scan_20261211.jpg)
 
 
 ## D. Ungleichung $2^n > n$
 
+![alt text](image-4.png)
 
+<details>
+<summary class="n"><u><b>Bew. $\forall n \ge 2 gilt: 3^n \gt 2n + 1$</b></u></summary>
+
+![alt text](image-5.png)
+</details>
 
 
 
