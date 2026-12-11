@@ -187,39 +187,10 @@
 </details>
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 # Landau Symbole
 
 <details>
-<summary class="n"><u><b></b></u></summary>
-
-  <details>
-  <summary class="n"><u><b>Was sind d, Landau Symbole ?</b></u></summary>
+ <summary class="n"><u><b>Was sind d, Landau Symbole ?</b></u></summary>
 
   1) $\mathcal{O}$
      * __<u>Def.</u>__: $\mathcal{O}(T) = \{f: \mathbb{N} \to \mathbb{N} | \exists c, n_0 \in \mathbb{N} \text{ so dass } \color{#ff0037} f(n)  \color{#001eff} \le \color{#ff0037} c \cdot T(n) \color{#000000} \text{ für } \forall n \ge n_0 \}$
@@ -232,43 +203,6 @@
   3) $\Theta$
      * $\Theta(n) = \mathcal{O}(n) \cap \Omega(n)$
        * D. ist d. <span style="color: rgb(255, 0, 0) ">Bereich zw.</span> d. obere & d. unteren Grenze
-  </details>
-</details>
-
-
-
-
-# Divide and Conquer
-
-1) Merge-Sort für das Sortieren
-1) Karatsuba-Multiplikation
-1) Diskrete Fouriertransformation
-1) Master- Theorem
-
-<details>
-<summary class="n"><u><b>Wie funktioniert d. Divide and Conquer Methode ?</b></u></summary>
-
-![alt text](image-1.png)
-
-* Werden dann zusammengebaut: rekusiv
-
-</details>
-
-
-<details>
-<summary class="n"><u><b>Wie funktioniert das Merge-Sort allgem. ?</b></u></summary>
-
-<details>
-<summary class="n"><u><b>Was wird geg.?</b></u></summary>
-
-* unsort. Liste
-</details>
-
-* wenn $A$ nur aus einem Elem. besteht $\underrightarrow{\ \ \ \ \textcolor{#83b7ea}{\text{return}}\ \ \ \ }$ A
-
-
-
-
 </details>
 
 
@@ -276,257 +210,41 @@
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-# Rekursionsgleichung
+# D. Registermaschine (RAM) & d. Zählen elementarer Befehle
 
 <details>
-<summary class="n"><u><b>Wie lautet das Master-Theorem ?</b></u></summary>
+<summary class="n"><u><b>Wofür steht RAM ?</b></u></summary>
 
-$$T(n) \le a \cdot T\left(\left\lceil\frac{n}{b}\right\rceil\right) + c \cdot n^\alpha$$
-
-* man kann es sofort ablesen: $T(n) = 1 \cdot T\left(\frac{n}{2}\right) + \Theta(1)$
-  * $a = 1$  (ein rekursiver Aufruf)
-  * $b = 2$ (Problemgröße wird halbiert $\to n/2$)
-  * $c \cdot n^\alpha = \Theta(1) = \Theta(n^0) \implies \alpha = 0$
-
+Random Access Machine
+</details>
 
 <details>
-<summary class="n"><u><b>Was sind die 3. Fälle ?</b></u></summary>
+<summary class="n"><u><b>Was sind d. 2 Basisdatenstrukturen mit ihren garantierten Laufzeiten ?</b></u></summary>
 
-* $\alpha < \log_b(a)$: Die Blätter dominieren $\implies T(n) \in \Theta(n^{\log_b(a)})$
-* $\alpha = \log_b(a)$: Beide Ebenen halten sich die Waage $\implies T(n) \in \Theta(n^\alpha \log(n))$
-* $\alpha > \log_b(a)$: Die Wurzel / die lokalen Schritte dominieren $\implies T(n) \in \Theta(n^\alpha)$
+* Array
+* Doppelt-verkettete Liste $L$
 
+<details>
+<summary class="n"><u><b>Wie lange dauert es dem Konstruktor eine Liste $A(n)$, mit $n$ Elem., anzulegen ?</b></u></summary>
 
-* **<u>Beispiel</u>**:
-  $$T(n) = 3 \cdot T\left(\frac{n}{2}\right) + \Theta(n)$$
-* $a = 3$
-* $b = 2$
-* $\alpha= 1$
-
-Wir vgl. $\alpha$ mit $\log_b(a)$:
-
-* **<u>Nebenrechnung</u>**: $\log_2(3)$
-  * **<u>Abschätzen</u>**: Wir haben $2$ & $4$ als nächste Potenzzahlen = $\{\log_2(4)= 2, \log_2{4} = 2\}$. Da die 3 genau dazwischen liegt, können wir sagen, dass $\log_2(3) \approx 1.5$ ist.
-
-$$1 \lt \log_2(3)$$
-
-Somit haben wir hier den **1. Fall**:
-$$T(n) \in \Theta(n^{\log_b a})$$
-$$ \Leftrightarrow T(n) \in \Theta(n^{\log_2(3)})$$
-$$ \Leftrightarrow T(n) \in \Theta(n^{1.5})$$
+$\mathcal{O}(n)$
 </details>
 
 
 <details>
-<summary class="n"><u><b>Wie lauten d. andere Var. des Master-Theorems ?</b></u></summary>
+<summary class="n"><u><b>Wie lange dauert es einen Element aus $A[i]$ & d. Länge d. Liste (`A-length`) zu erhalten ? </b></u></summary>
 
-$$T(n) \le a \cdot T\left(\left\lceil\frac{n}{b}\right\rceil + d\right) + c \cdot n^\alpha$$
-* $d =$ additiver Zusatzaufwand
-
-<details>
-<summary class="n"><u><b>Wann taucht dieses auf ?</b></u></summary>
-
-* D: taucht auf, wenn sich d. Problemgröße $\lnot$ exakt halbiert, sondern z. B. durch Übertragsbits noch eine kleine Konstante hinzukommt (wie bei <code style="color: #ff6a00ff">Karatsuba</code>)
-* `Schranken` bleiben exakt dieselben wie beim normalen `Master-Theorem` 
+$\mathcal{O}(1)$
 </details>
-
-$$T(n) \le a \cdot T\left(\left\lceil\frac{n}{b}\right\rceil\right) + f(x)$$
-
-<details>
-<summary class="n"><u><b>Was sind hier d. 3 Fälle ?</b></u></summary>
-
-* $f(n) \in O(n^{\log_b a - \epsilon}) \implies T(n) \in O(n^{\log_b a})$ 
-* $f(n) \in \Theta(n^{\log_b a}) \implies T(n) \in O(f(n) \cdot \log n)$ 
-* $f(n) \in \Omega(n^{\log_b a + \epsilon}) \implies T(n) \in O(f(n))$
-</details>
-</details>
-
-</details>
-
-
-
-
-
-
-
-
-# Geometrische Reihe & arithmetische Reihe 
-
-<details>
-<summary class="n"><u><b>Wann verw. man d. geometrische Reihe ?</b></u></summary>
-
-Wenn ein Algorithmus $\lnot$ streng teilt oder d. Master-Theorem $\lnot$ direkt anwendbar ist, summiert man d. Ebenen des Rekursionsbaums mit zwei klassischen Reihen auf: `Geometrische Reihe` & `arithmetische Reihe` 
-</details>
-
-
-<details>
-<summary class="n"><u><b>Wie lautet d. geometrische Summenformel ? </b></u></summary>
-
-$$\sum_{i=0}^k x^i \in \begin{cases} \Theta(1) & \text{für } x < 1 \\ \Theta(k) & \text{für } x = 1 \\ \Theta(x^k) & \text{für } x > 1 \end{cases}$$
-</details>
-
-<details>
-<summary class="n"><u><b>Gaußsche Summenformel / Arithmetische Reihe ? </b></u></summary>
-
-$$\sum_{i=1}^n i = \frac{n(n+1)}{2} \in \Theta(n^2)$$
-</details>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-# Erwartungswert & Harmonische Reihe 
-
-<details>
-<summary class="n"><u><b>Wo kommen Erwartungswert & Harmonische Reihe vor ?</b></u></summary>
-
-Bei <span style="color: rgb(255, 0, 0) ">randomisierten Algorithmen</span> (Randomized Quicksort, Skip-Lists, Hashing) wird d. Laufzeit ü. Wahrscheinlichkeiten bestimmt
-</details>
-
-
-<details>
-<summary class="n"><u><b>Was ist d. Linearität des Erwartungswerts & Indikatoren ?</b></u></summary>
-
-$$\mathbb{E}[X] = \sum_{1 \le i < j \le n} \mathbb{E}[X_{i,j}] = \sum_{1 \le i < j \le n} \Pr(X_{i,j} = 1)$$
-
-Für `Quicksort` ist d. Wahrscheinlichkeit, dass d. Elem. an Rang $i$ und $j$ vgl. werden: $$\Pr(X_{i,j} = 1) = \frac{2}{j - i + 1}$$
-</details>
-
-<details>
-<summary class="n"><u><b>Wann kommt d. harmonische Reihe ins Spiel ?</b></u></summary>
-
-* Beim **Aufsummieren**
-
-$$H_n = \sum_{k=1}^n \frac{1}{k} \le 1 + \ln n \in \Theta(\log n)$$
-
-Daraus ergibt sich für Randomized Quicksort: 
-
-$$\mathbb{E}[X] = \sum_{i=1}^n \sum_{k=1}^{n-i} \frac{2}{k+1} \le 2n \cdot (1 + \ln n) \in \mathbf{\Theta(n \log n)}$$
-</details>
-
-
-
-
-
-
-
-
-
-
-
-# Greedy Algorithmus
-
-https://youtu.be/EOTWELxHY9E
-
-
-<details>
-<summary class="n"><u><b>Was ist d. <span style="color: rgb(255, 0, 0) ">Huffman-Codierung: Average Bit Length ?</span></b></u></summary>
-
-* Beim `Greedy-Algorithmus zur Huffman-Kompression` berechnet man d. durchschnittl. <code style="color: rgb(193, 41, 231)">Codewortlänge (ABL = Average Bit Length)</code>
-
-<details>
-<summary class="n"><u><b>Wie lautet d. Formel ?</b></u></summary>
-
-$$ABL(T) = \sum_{k \in S} f_k \cdot \text{depth}_T(k)$$
-* $f_k$ = Häufigkeit des Zeichens $k$
-* $\text{depth}_T(k)$ = Tiefe im Huffman-Baum
-
-* Verschmilzt man d. beiden seltensten Zeichen $u$ & $v$ zu einem Knoten $\omega$, gilt d. handl. Rekursionsformel: $$ABL(T) = ABL(T_{u,v}) + f_u + f_v$$
-</details>
-</details>
-
-
-
-
-
 
 
 
 <details>
-<summary class="n"><u><b></b></u></summary>
+<summary class="n"><u><b>Wie lange dauert es dem Konstruktor folgende Befehle f. eine Doppelt-verkettete Liste $L$ auszuführen: `pushBack`, `pushFront`, `popBack`, `popFront`, `insert`, `remove`, `size`, `next`, `prec`</b></u></summary>
+
 </details>
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-Master-Theorem: $T(n) = a*T(n/b) + c*n^{\alpha}$
-* $a = 1$ (Wir verfolgen nur ein Teilproblem)
-* $b = 2$ (Wir halbieren unseren Problem)
-* $\alpha  = 0$ (Weil Aufwand rekursiv konstant ist)
-
-Jetzt müssen wir bestimmen, um welchen Fall es sich handelt.
-
-$\log_b(a) = \log_2(1) = 0$
-
-$0 = 0$
-
-Somit haben wir Fall 2: $T(n) \le \Omega(n^{\alpha} \cdot \log(n)) \Leftrightarrow T(n) \le \Omega(\log(n))$
-
-
-
-
+</details>
 
 
 
