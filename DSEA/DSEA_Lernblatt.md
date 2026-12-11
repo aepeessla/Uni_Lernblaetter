@@ -242,8 +242,8 @@ $\mathcal{O}(1)$
 <details>
 <summary class="n"><u><b>Wie lange dauert es dem Konstruktor folgende Befehle f. eine Doppelt-verkettete Liste $L$ auszuführen: `pushBack`, `pushFront`, `popBack`, `popFront`, `insert`, `remove`, `size`, `next`, `prec`</b></u></summary>
 
+$\mathcal{O}(1)$
 </details>
-
 </details>
 
 
